@@ -128,6 +128,7 @@ export function AppSidebar() {
               <SidebarMenuItem>
                 <Button
                   render={<Link href="/create" />}
+                  nativeButton={false}
                   variant="outline"
                   size="sm"
                   className="w-fit"
